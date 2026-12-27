@@ -1,0 +1,24 @@
+.qa { margin-top: 44px; border-top: 1px solid var(--line); }
+.qa details { border-bottom: 1px solid var(--line); }
+.qa summary { cursor: pointer; list-style: none; font-family: var(--serif); font-weight: 480; font-size: 22px; line-height: 1.35; padding: 20px 44px 20px 0; position: relative; }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::after { content: ""; position: absolute; right: 8px; top: 28px; width: 10px; height: 10px; border-right: 2px solid var(--green); border-bottom: 2px solid var(--green); transform: rotate(45deg); }
+.qa details[open] summary::after { transform: rotate(-135deg); top: 33px; }
+.qa p { padding: 0 0 24px; }
+.form-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 24px; }
+.form-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.field label { font-weight: 600; font-size: 17px; }
+input, select, textarea { font-family: var(--sans); font-weight: 400; font-size: 18px; line-height: 1.4; color: var(--ink); background: var(--sheet); border: 1px solid #A9AF9D; border-radius: 8px; padding: 13px 15px; min-height: 52px; width: 100%; }
+textarea { min-height: 170px; resize: vertical; line-height: 1.55; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--green); outline-offset: 0; border-color: var(--green); }
+select { appearance: none; padding-right: 42px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' stroke='%233E5636' stroke-width='1.8'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.counter { color: var(--soft); font-size: 15px; text-align: right; }
+.form-grid .btn { justify-self: start; }
+.btn[disabled] { opacity: .55; cursor: default; }
+.status:empty { display: none; }
+.status.is-error { color: var(--berry); }
+.status.is-sent { color: var(--green); }
+.no-js-note { color: var(--soft); font-size: 16px; margin-top: 24px; }
+@media (max-width: 620px) { .form-row { grid-template-columns: minmax(0, 1fr); } .qa summary { font-size: 20px; } }

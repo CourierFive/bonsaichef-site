@@ -4,104 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support · BonsaiChef</title>
-<meta name="description" content="Send the BonsaiChef team a question, a bug report, or feedback, and find answers to common questions about subscriptions, limits, and account deletion.">
+<meta name="description" content="Send a question, a bug report or feedback about BonsaiChef, and find answers on subscriptions, daily limits and deleting an account.">
+<link rel="canonical" href="https://bonsaichef.com/support">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bonsaichef.com/support">
+<meta property="og:title" content="Support · BonsaiChef">
+<meta property="og:description" content="Send a question, a bug report or feedback about BonsaiChef, and find answers on subscriptions, daily limits and deleting an account.">
+<meta property="og:image" content="https://bonsaichef.com/art/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap">
 <link rel="stylesheet" href="/site.css">
-<style>
-  .field { display: flex; flex-direction: column; gap: 6px; }
-  .field label { font-size: 14px; font-weight: 600; color: var(--hint); }
-  .form-grid { display: flex; flex-direction: column; gap: 20px; margin-top: 20px; }
-  .form-row { display: flex; gap: 20px; }
-  .form-row .field { flex: 1; }
-
-  input[type="text"], input[type="email"], select, textarea {
-    font: inherit;
-    font-size: 16px;
-    color: var(--near-black);
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 12px 14px;
-    min-height: 46px;
-    width: 100%;
-  }
-  textarea { min-height: 160px; resize: vertical; line-height: 1.6; }
-  input:focus, select:focus, textarea:focus {
-    outline: 2px solid var(--green);
-    outline-offset: -1px;
-    border-color: var(--green);
-  }
-  select {
-    appearance: none;
-    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' stroke='%237A5A3A' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 14px center;
-    padding-right: 38px;
-  }
-
-  /* Honeypot: off-screen for people, filled in by bots. Not display:none —
-     some bots skip hidden fields. */
-  .trap {
-    position: absolute;
-    left: -9999px;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-  }
-
-  .counter { font-size: 13px; color: var(--brown); text-align: right; }
-
-  button[type="submit"] {
-    font: inherit;
-    font-size: 16px;
-    font-weight: 600;
-    color: var(--cream);
-    background: var(--dark-green);
-    border: none;
-    border-radius: 999px;
-    padding: 15px 32px;
-    min-height: 48px;
-    cursor: pointer;
-    align-self: flex-start;
-  }
-  button[type="submit"]:hover { background: var(--near-black); }
-  button[type="submit"][disabled] { opacity: 0.55; cursor: default; }
-
-  .status { font-size: 15px; line-height: 1.6; margin: 0; }
-  .status:empty { display: none; }
-  .status.is-error { color: var(--low); }
-  .status.is-sent { color: var(--dark-green); }
-
-  .no-js-note { font-size: 14px; color: var(--hint); margin: 12px 0 0; }
-
-  @media (max-width: 600px) {
-    .form-row { flex-direction: column; gap: 20px; }
-  }
-</style>
+<link rel="stylesheet" href="/support.css">
 </head>
 <body>
-<div class="wrap">
-  <nav class="nav">
-    <a class="wordmark" href="/">BonsaiChef</a>
-    <div class="nav-links">
-      <a href="/support">Support</a>
-      <a href="/privacy">Privacy</a>
-      <a href="/terms">Terms</a>
-    </div>
-  </nav>
-</div>
-<main class="doc">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <a class="mark" href="/"><img src="/favicon.svg" alt="" width="38" height="38">BonsaiChef</a>
+  <nav aria-label="Site"><a href="/support">Support</a><a class="btn" href="https://apps.apple.com/us/app/bonsaichef/id6797431236">Get the app</a></nav>
+</header>
+<main class="doc" id="main">
 <h1>Support</h1>
 <p>Questions, bug reports, or feedback all reach the same place. Write below and you'll hear back within a couple of days.</p>
-
-<div class="card">
-<h2>Send us a message</h2>
-
+<div class="qa">
+<details><summary>How do I cancel my BonsaiChef Plus or Premium subscription?</summary><p>Subscriptions are managed by Apple: on your iPhone, open Settings → your name → Subscriptions → BonsaiChef → Cancel. Deleting the app does not cancel a subscription.</p></details>
+<details><summary>How do I restore my subscription on a new phone?</summary><p>Open BonsaiChef → Settings (Preferences in version 1.0) → BonsaiChef Premium → Restore Purchases, while signed in to the same Apple account.</p></details>
+<details><summary>Why did I hit a daily limit?</summary><p>Free accounts get one AI recipe a day, and from version 1.0.1 also five photo scans to try. Daily limits reset every day. BonsaiChef Plus raises them, and BonsaiChef Premium raises them further.</p></details>
+<details><summary>How do I delete my account?</summary><p>In the app: Settings (Preferences in version 1.0) → Account → Delete account ("Delete this phone's account" if you never signed in). Or send us a message below and we'll delete your server-side data within 30 days. See the <a href="/privacy">Privacy Policy</a> for details on what's stored where.</p></details>
+</div>
+<h2 id="write">Send a message</h2>
 <form id="contact-form" novalidate>
   <div class="form-grid">
     <div class="form-row">
@@ -138,28 +70,24 @@
       <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
     </div>
 
-    <button type="submit" id="submit">Send message</button>
+    <button class="btn" type="submit" id="submit">Send message</button>
     <p class="status" id="status" role="status" aria-live="polite"></p>
   </div>
 </form>
-
 <p class="no-js-note">Your message and email address are sent to our support inbox so we can reply. They aren't stored on our servers. Prefer your own mail app? Write to <a href="mailto:ethancoffin16@gmail.com">ethancoffin16@gmail.com</a>.</p>
-</div>
-
-<div class="card">
-<h2>Common questions</h2>
-<p><strong>How do I cancel my BonsaiChef Plus or Premium subscription?</strong><br>
-Subscriptions are managed by Apple: on your iPhone, open Settings → your name → Subscriptions → BonsaiChef → Cancel. Deleting the app does not cancel a subscription.</p>
-<p><strong>How do I restore my subscription on a new phone?</strong><br>
-Open BonsaiChef → Settings (Preferences in version 1.0) → BonsaiChef Premium → Restore Purchases, while signed in to the same Apple account.</p>
-<p><strong>Why did I hit a daily limit?</strong><br>
-Free accounts get one AI recipe a day, and from version 1.0.1 also five photo scans to try. Daily limits reset every day. BonsaiChef Plus raises them, and BonsaiChef Premium raises them further.</p>
-<p><strong>How do I delete my account?</strong><br>
-In the app: Settings (Preferences in version 1.0) → Account → Delete account ("Delete this phone's account" if you never signed in). Or send us a message above and we'll delete your server-side data within 30 days. See the <a href="/privacy">Privacy Policy</a> for details on what's stored where.</p>
-</div>
-
-<p style="margin-top:2rem;"><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a></p>
 </main>
+<div class="table"></div>
+<footer class="foot plain">
+  <div class="foot-row">
+    <nav aria-label="More"><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:ethancoffin16@gmail.com">ethancoffin16@gmail.com</a></nav>
+    <div>
+<!-- Begin fatsecret Platform API HTML Attribution Snippet -->
+<a href="https://platform.fatsecret.com">Powered by fatsecret Platform API</a>
+<!-- End fatsecret Platform API HTML Attribution Snippet -->
+    </div>
+  </div>
+  <small>© 2026 Ethan Coffin. App Store and iPhone are trademarks of Apple Inc.</small>
+</footer>
 
 <script>
 (function () {

@@ -3,159 +3,199 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BonsaiChef · Cook what you already have</title>
-<meta name="description" content="Tell BonsaiChef what's in your kitchen and it tells you what to cook. Hundreds of recipes built in, guided cook mode, and a meal log that doesn't take all night.">
+<title>BonsaiChef: cook what you already have</title>
+<meta name="description" content="An iPhone app that keeps your pantry, shows what you can cook from it, and logs what you eat. Free to download.">
+<meta name="apple-itunes-app" content="app-id=6797431236">
+<link rel="canonical" href="https://bonsaichef.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bonsaichef.com/">
+<meta property="og:title" content="BonsaiChef: cook what you already have">
+<meta property="og:description" content="Your pantry, what you can cook from it, and what you ate. For iPhone.">
+<meta property="og:image" content="https://bonsaichef.com/art/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An ink-painted bonsai in a rice bowl beside the words: Cook what you already have.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap">
+<link rel="preload" href="/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
-<style>
-  .hero {
-    display: flex;
-    gap: 80px;
-    align-items: center;
-    padding: 80px 0 88px;
-  }
-  .hero-copy { flex: 1; display: flex; flex-direction: column; gap: 26px; max-width: 620px; }
-  .hero-copy h1 {
-    font-size: clamp(40px, 5vw, 62px);
-    line-height: 1.18;
-    letter-spacing: 0.2px;
-    margin: 0;
-  }
-  .hero-copy .lede { font-size: 18px; max-width: 520px; margin: 0; }
-  .badge {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 10px;
-    align-self: flex-start;
-    background: var(--dark-green);
-    color: var(--cream);
-    border-radius: 999px;
-    padding: 14px 28px;
-    font-size: 15px;
-    font-weight: 600;
-  }
-  .badge span { color: var(--on-dark-muted); font-weight: 400; }
-
-  /* Phone mockup: the pantry screen, drawn in CSS */
-  .phone {
-    width: 320px;
-    flex-shrink: 0;
-    background: var(--cream);
-    border: 1px solid var(--line);
-    border-radius: 40px;
-    padding: 44px 24px 28px;
-    box-shadow: 0 6px 16px rgba(27, 33, 28, 0.08);
-  }
-  .phone-title { font-family: var(--serif); font-size: 28px; color: var(--dark-green); }
-  .phone-sub { font-size: 13px; color: var(--brown); margin-top: 2px; }
-  .phone .eyebrow { font-size: 11px; margin-top: 22px; }
-  .phone-card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    margin-top: 8px;
-  }
-  .phone-row {
-    display: flex;
-    justify-content: space-between;
-    padding: 12px 16px;
-    font-size: 14px;
-    border-bottom: 1px solid var(--line);
-  }
-  .phone-row:last-child { border-bottom: none; }
-  .phone-row .qty { color: var(--brown); }
-  .phone-row .qty-low { color: var(--low); }
-  .phone-cta {
-    background: var(--dark-green);
-    color: var(--cream);
-    border-radius: 999px;
-    text-align: center;
-    padding: 14px;
-    font-size: 15px;
-    font-weight: 600;
-    margin-top: 26px;
-  }
-
-  /* Features */
-  .features { display: flex; border-top: 1px solid var(--line); }
-  .feature { flex: 1; padding: 44px 40px; display: flex; flex-direction: column; gap: 12px; }
-  .feature:first-child { padding-left: 0; }
-  .feature:last-child { padding-right: 0; }
-  .feature + .feature { border-left: 1px solid var(--line); }
-  .feature h2 { font-size: 22px; margin: 0; }
-  .feature p { font-size: 15px; line-height: 1.6; margin: 0; }
-
-  @media (max-width: 920px) {
-    .hero { flex-direction: column; gap: 56px; padding: 56px 0 64px; }
-    .features { flex-direction: column; }
-    .feature { padding: 32px 0; }
-    .feature + .feature { border-left: none; border-top: 1px solid var(--line); }
-  }
-</style>
+<link rel="stylesheet" href="/home.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"BonsaiChef","operatingSystem":"iOS 16.4 or later","applicationCategory":"LifestyleApplication","url":"https://bonsaichef.com/","installUrl":"https://apps.apple.com/us/app/bonsaichef/id6797431236","image":"https://bonsaichef.com/apple-touch-icon.png","author":{"@type":"Person","name":"Ethan Coffin"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <a class="mark" href="/"><img src="/favicon.svg" alt="" width="38" height="38">BonsaiChef</a>
+  <nav aria-label="Site"><a href="/support">Support</a><a class="btn" href="https://apps.apple.com/us/app/bonsaichef/id6797431236">Get the app</a></nav>
+</header>
 
-  <nav class="nav">
-    <a class="wordmark" href="/">BonsaiChef</a>
-    <div class="nav-links">
-      <a href="/support">Support</a>
-      <a href="/privacy">Privacy</a>
-      <a href="/terms">Terms</a>
+<main id="main">
+<section class="hero">
+  <img class="hills" src="/art/hills.webp" alt="" width="1400" height="735">
+  <img class="tree" src="/art/tree.webp" srcset="/art/tree-s.webp 640w, /art/tree.webp 1040w" sizes="(max-width: 860px) 96vw, 620px" alt="A bonsai growing in a rice bowl, painted in ink" width="1040" height="1209" fetchpriority="high">
+  <div class="table"></div>
+  <img class="seal" src="/art/seal.webp" alt="" width="112" height="112">
+  <div class="hero-words">
+    <h1>Cook what you already have.</h1>
+    <p>BonsaiChef keeps your pantry, shows what you can cook from it, and logs what you eat.</p>
+    <a class="btn" href="https://apps.apple.com/us/app/bonsaichef/id6797431236">Download for iPhone</a><span class="free">Free on the App Store</span>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="pantry">
+  <div class="lead">
+    <h2 id="pantry">Start with what’s in the kitchen.</h2>
+    <p>Type it in or scan the barcode. With Plus, a photo of the counter or a grocery receipt does it too.</p>
+
+  </div>
+  <div class="shelf-wrap">
+    <div class="table"></div>
+    <div class="shelves">
+      <ul class="shelf">
+        <li><img src="/art/eggs.webp" alt="" width="520" height="442" loading="lazy"><b>Eggs</b><span>8</span></li>
+        <li><img src="/art/lemons.webp" alt="" width="520" height="442" loading="lazy"><b>Lemons</b><span class="low">2, low</span></li>
+        <li><img src="/art/garlic.webp" alt="" width="520" height="442" loading="lazy"><b>Garlic</b><span>1 head</span></li>
+      </ul>
+      <ul class="shelf">
+        <li><img src="/art/onions.webp" alt="" width="520" height="442" loading="lazy"><b>Onions</b><span>3</span></li>
+        <li><img src="/art/tomatoes.webp" alt="" width="520" height="442" loading="lazy"><b>Cherry tomatoes</b><span>1 pint</span></li>
+        <li><img src="/art/pepper.webp" alt="" width="520" height="442" loading="lazy"><b>Bell pepper</b><span>2</span></li>
+      </ul>
     </div>
-  </nav>
+  </div>
+  <p class="also">Also here: chicken thighs, chicken broth, spinach, cheddar, milk, butter, spaghetti and parsley.</p>
+</section>
 
-  <section class="hero">
-    <div class="hero-copy">
-      <div class="eyebrow">For iPhone · August 2026</div>
-      <h1>Cook what you already have.</h1>
-      <p class="lede">Tell BonsaiChef what's in your kitchen and it tells you what to cook. Hundreds of recipes built in, guided cook mode, and a meal log that doesn't take all night.</p>
-      <div class="badge">Coming to the App Store <span>· August 2026</span></div>
+<section class="sec cook" aria-labelledby="cook">
+  <div class="two">
+    <div class="lead">
+      <h2 id="cook">See what you can make tonight.</h2>
+      <p>Hundreds of recipes come with the app, and each one is checked against your pantry. You can save recipes from other sites, or have AI write a new one around what you own.</p>
+
     </div>
-
-    <div class="phone" aria-hidden="true">
-      <div class="phone-title">Pantry</div>
-      <div class="phone-sub">14 things on hand</div>
-      <div class="eyebrow">Proteins</div>
-      <div class="phone-card">
-        <div class="phone-row"><span>Chicken thighs</span><span class="qty">2 lb</span></div>
-        <div class="phone-row"><span>Eggs</span><span class="qty">8</span></div>
+    <div class="menu">
+      <h3>Ready to cook</h3>
+      <ul>
+        <li><b>Veggie and Cheese Omelet</b><span>15 min</span></li>
+        <li><b>Skillet Lemon Butter Chicken Thighs</b><span>30 min</span></li>
+      </ul>
+      <h3>Missing a few things</h3>
+      <ul>
+        <li><b>Simple Buttered Corn</b><span>15 min</span><i>frozen corn</i></li>
+        <li><b>Potato and Onion Frittata</b><span>35 min</span><i>russet potatoes</i></li>
+      </ul>
+    </div>
+  </div>
+  <div class="steps">
+    <img class="pan" src="/art/pan.webp" alt="An omelet in a cast iron pan" width="960" height="667" loading="lazy">
+    <div class="card" id="cookmode" role="group" aria-label="Cook mode, Veggie and Cheese Omelet">
+      <div aria-live="polite" id="step">
+        <p class="n">Step 1 of 5</p>
+        <p class="t">In a medium bowl, whisk the eggs, milk, a pinch of salt, and pepper until well blended.</p>
       </div>
-      <div class="eyebrow">Produce</div>
-      <div class="phone-card">
-        <div class="phone-row"><span>Spinach</span><span class="qty">1 bag</span></div>
-        <div class="phone-row"><span>Lemons</span><span class="qty qty-low">2 · low</span></div>
-        <div class="phone-row"><span>Garlic</span><span class="qty">1 head</span></div>
+      <div class="nav"><button class="back" id="back" type="button" disabled>Back</button><button class="next" id="next" type="button">Next</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="track">
+  <div class="track">
+    <div>
+      <div class="lead">
+        <h2 id="track">Type what you ate.</h2>
+        <p>Restaurant and packaged foods too. Or scan the barcode, or with Plus, photograph the plate.</p>
+
       </div>
-      <div class="phone-cta">What can I make?</div>
+      <div class="log">
+        <div class="typed">2 scrambled eggs, toast and a banana</div>
+        <dl>
+          <div><dt>Scrambled eggs, 2</dt><dd>200</dd></div>
+          <div><dt>Toast, 1 slice</dt><dd>73</dd></div>
+          <div><dt>Banana, 1</dt><dd>122</dd></div>
+          <div class="sum"><dt>395 kcal<small>16 g protein, 43 g carbs, 17 g fat</small></dt></div>
+        </dl>
+        <p class="fine">A general guide, not medical advice.</p>
+      </div>
     </div>
-  </section>
+    <img class="plate" src="/art/plate.webp" alt="A plate with scrambled eggs, toast and a banana" width="960" height="667" loading="lazy">
+  </div>
+</section>
 
-  <section class="features">
-    <div class="feature">
-      <h2>What can I make?</h2>
-      <p>One tap sorts recipes into "ready to cook" and "missing a few things," with the missing pieces listed so nothing surprises you halfway through.</p>
-    </div>
-    <div class="feature">
-      <h2>Cook mode</h2>
-      <p>One step at a time, a big Next button, and a screen that stays awake. Your pantry updates itself when you finish.</p>
-    </div>
-    <div class="feature">
-      <h2>Track</h2>
-      <p>Log meals four ways: typed, barcode, label, or plate. Each is labeled for how exact it is. A general guide, not medical advice.</p>
-    </div>
-  </section>
+<section class="facts" aria-label="Privacy">
+  <p>No account needed to start.</p>
+  <p>No ads.</p>
+  <p>Your pantry and meals stay on your phone.</p>
+</section>
 
-  <footer class="footer">
-    <div>Questions? <a href="mailto:ethancoffin16@gmail.com">ethancoffin16@gmail.com</a> · <a href="/support">Support</a></div>
-    <div>Powered by <a href="https://platform.fatsecret.com">fatsecret Platform API</a> · &copy; 2026 Ethan Coffin</div>
-  </footer>
+<section class="sec" aria-labelledby="price">
+  <h2 id="price">Free, and two plans.</h2>
+  <div class="plans">
+    <div><h3>Free</h3><p class="cost"><b>$0</b></p>
+      <ul><li>Pantry, recipes and cook mode</li><li>Typed logging and barcodes</li><li>1 AI recipe a day</li></ul></div>
+    <div><h3>Plus</h3><p class="cost"><b>$4.99</b> a month or <b>$49.99</b> a year</p>
+      <ul><li>Everything in Free</li><li>30 photo scans a day</li><li>3 AI recipes a day</li></ul></div>
+    <div><h3>Premium</h3><p class="cost"><b>$9.99</b> a month or <b>$79.99</b> a year</p>
+      <ul><li>Everything in Free</li><li>50 photo scans a day</li><li>25 AI recipes a day</li></ul></div>
+  </div>
+</section>
+</main>
 
-</div>
+<section class="end" aria-labelledby="end">
+  <img class="moon" src="/art/moon.webp" alt="The bonsai in front of a full moon" width="1000" height="1000" loading="lazy">
+
+  <h2 id="end">What’s for dinner?</h2>
+  <a class="btn" href="https://apps.apple.com/us/app/bonsaichef/id6797431236">Download for iPhone</a>
+  <p>iOS 16.4 or later</p>
+</section>
+<footer class="foot">
+  <div class="foot-row">
+    <nav aria-label="More"><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:ethancoffin16@gmail.com">ethancoffin16@gmail.com</a></nav>
+    <div>
+<!-- Begin fatsecret Platform API HTML Attribution Snippet -->
+<a href="https://platform.fatsecret.com">Powered by fatsecret Platform API</a>
+<!-- End fatsecret Platform API HTML Attribution Snippet -->
+    </div>
+  </div>
+  <small>© 2026 Ethan Coffin. App Store and iPhone are trademarks of Apple Inc.</small>
+</footer>
+
+<script>
+(function () {
+  // The omelet above, step by step, exactly as cook mode shows it.
+  var steps = [
+    'In a medium bowl, whisk the eggs, milk, a pinch of salt, and pepper until well blended.',
+    'Melt 1/2 tbsp butter in an 8-inch nonstick skillet over medium heat. Add the bell pepper and onion; cook 3 minutes until softened. Add the spinach and cook 1 minute until wilted. Transfer the vegetables to a plate.',
+    'Melt the remaining 1/2 tbsp butter in the same skillet. Pour in the egg mixture and let it set for 30 seconds, then gently push the cooked edges toward the center, tilting the pan so uncooked egg flows underneath, until mostly set but still slightly wet on top, about 2 minutes.',
+    'Scatter the cheddar and cooked vegetables over one half of the omelet. Fold the other half over the filling and slide it onto a plate.',
+    'Let stand 1 minute so the cheese finishes melting, then cut in half and serve immediately.'
+  ];
+  var left = [['Eggs', '8, now 2'], ['Bell pepper', '2, now 1½'], ['Onions', '3, now 2¾']];
+  var at = 0, box = document.getElementById('step'), back = document.getElementById('back'), next = document.getElementById('next');
+  function p(cls, text) { var e = document.createElement('p'); e.className = cls; e.textContent = text; return e; }
+  function draw() {
+    box.textContent = '';
+    if (at < steps.length) {
+      box.appendChild(p('n', 'Step ' + (at + 1) + ' of ' + steps.length));
+      box.appendChild(p('t', steps[at]));
+    } else {
+      box.appendChild(p('n', 'Tell it what you used, and the pantry updates.'));
+      var ul = document.createElement('ul'); ul.className = 'used';
+      left.forEach(function (row) {
+        var li = document.createElement('li'), s = document.createElement('span');
+        li.appendChild(document.createTextNode(row[0])); s.textContent = row[1]; li.appendChild(s); ul.appendChild(li);
+      });
+      box.appendChild(ul);
+    }
+    back.disabled = at === 0;
+    next.textContent = at < steps.length - 1 ? 'Next' : at === steps.length - 1 ? 'Finish' : 'Start over';
+  }
+  next.addEventListener('click', function () { at = at === steps.length ? 0 : at + 1; draw(); });
+  back.addEventListener('click', function () { if (at) at -= 1; draw(); });
+}());
+</script>
 </body>
 </html>
