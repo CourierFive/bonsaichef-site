@@ -19,10 +19,10 @@
 .shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .shelf li { text-align: center; }
 .shelf img { width: 100%; margin-bottom: -4%; }
-.shelf b { display: block; margin-top: 54px; font-family: var(--serif); font-weight: 500; font-size: 20px; line-height: 1.25; }
+.shelf b { display: block; margin-top: 44px; font-family: var(--serif); font-weight: 500; font-size: 20px; line-height: 1.25; }
 .shelf span { color: var(--soft); font-size: 17px; }
 .shelf .low { color: var(--berry); }
-.shelf-wrap > .table { position: absolute; left: 0; right: 0; top: calc((100vw - var(--gut) * 2) / 6 * .85 - 34px); z-index: -1; }
+.shelf-wrap > .table { position: absolute; left: 0; right: 0; top: calc((100vw - var(--gut) * 2) / 6 * .71 - 17px); z-index: -1; }
 .also { margin-top: 38px; color: var(--soft); max-width: 44em; }
 
 /* Cook */
@@ -93,7 +93,7 @@
   .sec { padding-left: 22px; padding-right: 22px; }
   .shelf-wrap { margin: 12px -22px 0; }
   .shelves { grid-template-columns: minmax(0, 1fr); padding: 0; gap: 26px; }
-  .shelf { padding: 0 10px; background: url(/art/line.webp) center top calc((100vw - 20px) / 3 * .85 - 34px) / 1300px 56px no-repeat; }
+  .shelf { padding: 0 10px; background: url(/art/line.webp) center top calc((100vw - 20px) / 3 * .71 - 17px) / 1300px 56px no-repeat; }
   .shelf-wrap > .table { display: none; }
   .shelf b { margin-top: 44px; font-size: 17px; }
   .shelf span { font-size: 16px; }
